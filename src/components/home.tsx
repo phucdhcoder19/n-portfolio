@@ -22,18 +22,24 @@ const Home = () => {
     // Top Row - Left
     {
       title: "Student Event Organizer",
-      role: "Event Organizer", 
+      role: "Event Organizer",
       teamSize: 5,
       year: 2022,
-      overview: "Organized interactive and educational activities for primary school students.",
+      overview:
+        "Organized interactive and educational activities for primary school students.",
       keyContributions: [
         "Planned and hosted engaging games",
         "Explained rules clearly",
         "Ensured a safe and fun environment",
-        "Collaborated with team members"
+        "Collaborated with team members",
       ],
-      skillsGained: ["Event planning", "teamwork", "communication", "problem-solving"],
-      emoji: "🎉"
+      skillsGained: [
+        "Event planning",
+        "teamwork",
+        "communication",
+        "problem-solving",
+      ],
+      emoji: "🎉",
     },
     // Top Row - Right
     {
@@ -41,14 +47,20 @@ const Home = () => {
       role: "Sales Consultant",
       teamSize: 10,
       year: 2023,
-      overview: "Worked as a frontline sales consultant to promote beverage products.",
+      overview:
+        "Worked as a frontline sales consultant to promote beverage products.",
       keyContributions: [
         "Engaged customers and introduced new drinks",
         "Upsold combo deals based on customer needs",
-        "Delivered service aligned with company standards"
+        "Delivered service aligned with company standards",
       ],
-      skillsGained: ["Sales", "customer service", "persuasion", "interpersonal communication"],
-      emoji: "🛍️"
+      skillsGained: [
+        "Sales",
+        "customer service",
+        "persuasion",
+        "interpersonal communication",
+      ],
+      emoji: "🛍️",
     },
     // Bottom Row - Left
     {
@@ -56,15 +68,21 @@ const Home = () => {
       role: "Project Leader",
       teamSize: 10,
       year: 2023,
-      overview: "Led a team to build a discount voucher strategy for VinFast focused on profitability and appeal.",
+      overview:
+        "Led a team to build a discount voucher strategy for VinFast focused on profitability and appeal.",
       keyContributions: [
         "Conducted market research and customer segmentation",
         "Developed a data-driven discount plan",
         "Managed budget and cost-efficiency",
-        "Presented final proposal to mock stakeholders"
+        "Presented final proposal to mock stakeholders",
       ],
-      skillsGained: ["Leadership", "strategic thinking", "financial planning", "business presentation"],
-      emoji: "🚀"
+      skillsGained: [
+        "Leadership",
+        "strategic thinking",
+        "financial planning",
+        "business presentation",
+      ],
+      emoji: "🚀",
     },
     // Bottom Row - Right
     {
@@ -72,16 +90,23 @@ const Home = () => {
       role: "Team Leader",
       teamSize: 6,
       year: 2023,
-      overview: "Led a team project to study consumer behavior on an e-commerce platform.",
+      overview:
+        "Led a team project to study consumer behavior on an e-commerce platform.",
       keyContributions: [
         "Designed and conducted user surveys",
         "Analyzed data using SPSS",
         "Interpreted findings to understand e-commerce trends",
-        "Presented research results with actionable insights"
+        "Presented research results with actionable insights",
       ],
-      skillsGained: ["Leadership", "market research", "data analysis (SPSS)", "reporting", "critical thinking"],
-      emoji: "🛒"
-    }
+      skillsGained: [
+        "Leadership",
+        "market research",
+        "data analysis (SPSS)",
+        "reporting",
+        "critical thinking",
+      ],
+      emoji: "🛒",
+    },
   ];
 
   // Certificates data
@@ -118,7 +143,7 @@ const Home = () => {
                 className="w-40 h-40 md:w-48 md:h-48 rounded-full object-cover border-4 border-white shadow-lg"
               />
             </div>
-            
+
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-800 mb-4">
               Đặng Thị Yến Nhi
             </h1>
@@ -168,15 +193,24 @@ const Home = () => {
                       className="w-32 h-32 md:w-40 md:h-40 rounded-full object-cover border-3 border-teal-200 shadow-md"
                     />
                   </div>
-                  
+
                   {/* About Text */}
                   <div className="flex-1 text-center md:text-left">
                     <h3 className="text-xl font-semibold text-teal-700 mb-2">
                       Đặng Thị Yến Nhi
                     </h3>
-                    <p className="text-lg text-gray-600 mb-4">Marketing Intern</p>
+                    <p className="text-lg text-gray-600 mb-4">
+                      Marketing Intern
+                    </p>
                     <p className="text-gray-700 leading-relaxed">
-                      I am a detail-oriented and enthusiastic Marketing student with a passion for branding, market research, and consumer behavior. I have foundational knowledge in social media management, content creation, and event organization, gained through both academic coursework and extracurricular projects. I am eager to apply marketing principles in real business settings and contribute as a valuable team member.
+                      I am a detail-oriented and enthusiastic Marketing student
+                      with a passion for branding, market research, and consumer
+                      behavior. I have foundational knowledge in social media
+                      management, content creation, and event organization,
+                      gained through both academic coursework and
+                      extracurricular projects. I am eager to apply marketing
+                      principles in real business settings and contribute as a
+                      valuable team member.
                     </p>
                   </div>
                 </div>
@@ -195,9 +229,6 @@ const Home = () => {
             viewport={{ once: true }}
             variants={fadeIn}
           >
-            <h2 className="text-3xl font-bold text-center mb-12 text-gray-800">
-              Skills
-            </h2>
             <SkillsSection />
           </motion.div>
         </div>
@@ -215,7 +246,7 @@ const Home = () => {
             <h2 className="text-3xl font-bold text-center mb-12 text-gray-800">
               Project Experience
             </h2>
-            
+
             {/* 2x2 Grid Layout */}
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {projects.map((project, index) => (
@@ -360,7 +391,7 @@ const Home = () => {
                         <p className="text-gray-600">Marketing Intern</p>
                       </div>
                     </div>
-                    
+
                     <div className="space-y-4">
                       <div className="flex items-center">
                         <span className="text-xl mr-3">📧</span>
@@ -374,7 +405,7 @@ const Home = () => {
                           </a>
                         </div>
                       </div>
-                      
+
                       <div className="flex items-center">
                         <span className="text-xl mr-3">📞</span>
                         <div>
@@ -387,7 +418,7 @@ const Home = () => {
                           </a>
                         </div>
                       </div>
-                      
+
                       <div className="flex items-center">
                         <span className="text-xl mr-3">📸</span>
                         <div>
@@ -402,19 +433,21 @@ const Home = () => {
                           </a>
                         </div>
                       </div>
-                      
+
                       <div className="flex items-center">
                         <span className="text-xl mr-3">📍</span>
                         <div>
                           <p className="text-sm text-gray-500">Address</p>
-                          <p className="text-gray-700">Ho Chi Minh City, Vietnam</p>
+                          <p className="text-gray-700">
+                            Ho Chi Minh City, Vietnam
+                          </p>
                         </div>
                       </div>
                     </div>
                   </CardContent>
                 </Card>
               </div>
-              
+
               {/* Contact Form */}
               <div>
                 <ContactForm />
